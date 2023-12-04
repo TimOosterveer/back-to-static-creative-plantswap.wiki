@@ -7,3 +7,9 @@
 [📥 | Integreren](https://github.com/TimOosterveer/back-to-static-creative-plantswap/wiki/4.-Integreren)
 
 [🧩 | Testen](https://github.com/TimOosterveer/back-to-static-creative-plantswap/wiki/5.-Testen)
+
+
+***
+
+
+[🔎 | Analyseren Site Generator](https://github.com/TimOosterveer/back-to-static-creative-plantswap/wiki/1.-Analyseren-Site-Generator)
